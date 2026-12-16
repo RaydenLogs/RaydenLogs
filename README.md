@@ -67,6 +67,7 @@ status   : ● open to collaborate
 <div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=lua,java,c,cpp,cs,python,php,mysql,js,html,css,dart,flutter,godot,bootstrap,vscode,idea,androidstudio,git,github,mariadb,arduino,figma,ps,pr,ae,blender&perline=9&theme=dark">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,c,cpp,cs,python,php,mysql,js,html,css,dart,flutter,godot,bootstrap,vscode,idea,androidstudio,git,github,mariadb,arduino,figma,ps,pr,ae,blender&perline=9&theme=dark">
   <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=lua,java,c,cpp,cs,python,php,mysql,js,html,css,dart,flutter,godot,bootstrap,vscode,idea,androidstudio,git,github,mariadb,arduino,figma,ps,pr,ae,blender&perline=9&theme=light">
   <img alt="Tech stack" src="https://skillicons.dev/icons?i=lua,java,c,cpp,cs,python,php,mysql,js,html,css,dart,flutter,godot,bootstrap,vscode,idea,androidstudio,git,github,mariadb,arduino,figma,ps,pr,ae,blender&perline=9">
 </picture>
