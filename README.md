@@ -6,8 +6,8 @@
   <img alt="Muh Rayhan S" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&pause=1200&color=858585&center=true&vCenter=true&width=620&height=50&lines=%E2%9D%AF+Muh+Rayhan+S;%2F%2F+Rayden+Logs+%C2%B7+Developer;%2F%2F+Rayden+Viz+%C2%B7+Graphic+Designer">
 </picture>
 
-*Semua orang sibuk terlihat. **Saya sibuk membangun sesuatu yang bekerja.***<br>
-*Everyone is busy looking busy. **I'm busy building something that works.***
+*Semua orang sibuk tampil. **Saya sibuk membangun sesuatu yang berdampak.***<br>
+*Everyone else is chasing attention. **I'm building something that works.***
 
 [![Instagram](https://img.shields.io/badge/Instagram-050505?style=flat-square&logo=instagram&logoColor=d4d4d4&labelColor=1d1d1d)](https://www.instagram.com/rayden.logs/)
 [![Threads](https://img.shields.io/badge/Threads-050505?style=flat-square&logo=threads&logoColor=d4d4d4&labelColor=1d1d1d)](https://www.threads.com/@rayden.logs)
